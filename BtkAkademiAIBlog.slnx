@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="BtkAkademiAIBlog.WebApi/BtkAkademiAIBlog.WebApi.csproj" Id="44b9fc1e-0776-48b9-8f63-19156c976b22" />
+  <Project Path="BtkAkademiAIBlog.WebUI/BtkAkademiAIBlog.WebUI.csproj" Id="897732d1-fbaf-493b-811d-b34764b92c9d" />
+</Solution>
